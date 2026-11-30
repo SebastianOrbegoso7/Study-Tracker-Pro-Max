@@ -11,6 +11,10 @@
 2. Let CMake configure (if Qt is not auto-detected, set `CMAKE_PREFIX_PATH` to your Qt kit folder, e.g., `C:/Qt/6.x.x/msvc2022_64`).
 3. Build and run the `MyQtProject` target.
 
+Contributions: 
+  Aiden:
+          Implemented and integrated the GUI-to-backend course entry pipeline (Task 1), including live auto-difficulty detection, strict course-code and numeric-range validation, overloaded Schedule::addCourse() credit-cap enforcement, and exception handling in MainWindow. Without this layer, malformed course codes (such as "COP3003" missing a space) would crash std::stoi or pollute Schedule::courseList, and adding courses past the 18-credit semester cap would allow invalid schedules or leak heap-allocated
+
 ## AI Use Disclosure
 We used **Google Gemini** for:
 * Qt 6 GUI setup and fixing `QCalendarWidget` because we couldn't get it to work seamlessly.
